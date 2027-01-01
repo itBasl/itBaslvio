@@ -96,7 +96,7 @@ Si quieren que agregue algún cambio, tienen una sugerencia o encuentran un prob
 ## Build from source
 
 ```bash
-git clone [https://github.com/itBasl/itBaslvio.git](https://github.com/itBasl/itBaslvio.git)
+git clone https://github.com/itBasl/itBaslvio.git
 cd itBaslvio
 ```
 
