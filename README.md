@@ -10,7 +10,7 @@
     Custom build of open-source Nuvio with a few personal tweaks, synced with the official <code>api.nuvio.tv</code> backend.
   </p>
 
-  [GitHub Releases](https://github.com/itBasl/NuvioDesktop/releases/latest) · [Issues](https://github.com/itBasl/NuvioDesktop/issues) · [Official Nuvio](https://nuvio.tv)
+  [GitHub Releases](https://github.com/itBasl/itBaslvio/releases/latest) · [Issues](https://github.com/itBasl/itBaslvio/issues) · [Official Nuvio](https://nuvio.tv)
 
 </div>
 
@@ -31,7 +31,7 @@
 </ul>
 
 <h3>التحميل</h3>
-<p>حمّل آخر إصدار من <a href="https://github.com/itBasl/NuvioDesktop/releases/latest">GitHub Releases</a>:</p>
+<p>حمّل آخر إصدار من <a href="https://github.com/itBasl/itBaslvio/releases/latest">GitHub Releases</a>:</p>
 <ul>
   <li><strong>ويندوز</strong> (<code>Nuvio-itBasl-windows.msi</code>): ثبته بشكل طبيعي على الجهاز</li>
   <li><strong>أندرويد جوال</strong> (<code>Nuvio-itBasl-android.apk</code>): ثبته على جوالك مع تفعيل التثبيت من مصادر غير معروفة</li>
@@ -41,7 +41,7 @@
 <h3>التحديثات</h3>
 <p>عشان يوصلك تنبيه أول ما ينزل إصدار جديد اضغط <strong>Watch ← Custom ← Releases</strong> أعلى الصفحة. ملاحظة: لا تثبّت تحديثات نوفيو الرسمية فوق هذي النسخة عشان ما تروح التعديلات.</p>
 
-<p>إذا عندكم أي تعديلات تبونها، أو اقتراح، أو واجهتكم مشكلة افتحوا تكت هنا: <a href="https://github.com/itBasl/NuvioDesktop/issues">Issues</a></p>
+<p>إذا عندكم أي تعديلات تبونها، أو اقتراح، أو واجهتكم مشكلة افتحوا تكت هنا: <a href="https://github.com/itBasl/itBaslvio/issues">Issues</a></p>
 
 </div>
 
@@ -58,7 +58,7 @@ Custom build of open-source Nuvio (GPL-3.0). I didn't change much—just added a
 - Uses the official `api.nuvio.tv` backend for sign-in and sync
 
 ### Downloads
-Download the latest build from [GitHub Releases](https://github.com/itBasl/NuvioDesktop/releases/latest):
+Download the latest build from [GitHub Releases](https://github.com/itBasl/itBaslvio/releases/latest):
 - **Windows** (`Nuvio-itBasl-windows.msi`): run the installer as usual
 - **Android Mobile** (`Nuvio-itBasl-android.apk`): install on your phone (allow installs from unknown sources)
 - **Android TV** (`Nuvio-itBasl-tv.apk`): sideload on your TV (allow installs from unknown sources)
@@ -66,7 +66,7 @@ Download the latest build from [GitHub Releases](https://github.com/itBasl/Nuvio
 ### Updates
 Click **Watch → Custom → Releases** at the top of the repo to get notified when a new version drops. Note: installing official Nuvio updates over this build will overwrite these tweaks.
 
-If there are any tweaks you'd like added, suggestions, or bugs, open an issue here: [Issues](https://github.com/itBasl/NuvioDesktop/issues)
+If there are any tweaks you'd like added, suggestions, or bugs, open an issue here: [Issues](https://github.com/itBasl/itBaslvio/issues)
 
 ---
 
@@ -81,7 +81,7 @@ Compilación personalizada de Nuvio de código abierto (GPL-3.0). No cambié muc
 - Usa el servidor oficial `api.nuvio.tv` para iniciar sesión y sincronizar
 
 ### Descargas
-Descarga el archivo para tu dispositivo en [GitHub Releases](https://github.com/itBasl/NuvioDesktop/releases/latest):
+Descarga el archivo para tu dispositivo en [GitHub Releases](https://github.com/itBasl/itBaslvio/releases/latest):
 - **Windows** (`Nuvio-itBasl-windows.msi`): instala el archivo normalmente
 - **Android móvil** (`Nuvio-itBasl-android.apk`): instálalo en tu móvil permitiendo fuentes desconocidas
 - **Android TV** (`Nuvio-itBasl-tv.apk`): instálalo en la TV permitiendo fuentes desconocidas
@@ -89,15 +89,15 @@ Descarga el archivo para tu dispositivo en [GitHub Releases](https://github.com/
 ### Actualizaciones
 Pulsa **Watch → Custom → Releases** arriba para recibir avisos cuando salga una nueva versión. Nota: instalar actualizaciones oficiales de Nuvio encima sobrescribirá estos ajustes.
 
-Si quieren que agregue algún cambio, tienen una sugerencia o encuentran un problema, abran un issue aquí: [Issues](https://github.com/itBasl/NuvioDesktop/issues)
+Si quieren que agregue algún cambio, tienen una sugerencia o encuentran un problema, abran un issue aquí: [Issues](https://github.com/itBasl/itBaslvio/issues)
 
 ---
 
 ## Build from source
 
 ```bash
-git clone [https://github.com/itBasl/NuvioDesktop.git](https://github.com/itBasl/NuvioDesktop.git)
-cd NuvioDesktop
+git clone [https://github.com/itBasl/itBaslvio.git](https://github.com/itBasl/itBaslvio.git)
+cd itBaslvio
 ```
 
 ### Run the app
